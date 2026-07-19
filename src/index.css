@@ -1,0 +1,399 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+
+/* App */
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transition: 0.4s ease;
+}
+
+
+/* Themes */
+
+.light {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+
+.dark {
+  background: linear-gradient(135deg, #020617, #1e293b);
+}
+
+
+
+/* Main Card */
+
+.todo-container {
+
+  width:100%;
+  max-width:550px;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  background:rgba(255,255,255,0.15);
+
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,0.25);
+
+  box-shadow:0 10px 30px rgba(0,0,0,0.25);
+
+}
+
+
+
+/* Header - Title + Toggle Side by Side */
+
+.header {
+
+  display:flex;
+
+  justify-content:flex-start;
+
+  align-items:center;
+
+  gap:15px;
+
+  margin-bottom:25px;
+
+}
+
+
+.header h1 {
+
+  color:white;
+
+  font-size:32px;
+
+}
+
+
+
+/* Theme Toggle Button */
+
+.theme-btn {
+
+  width:45px;
+
+  height:45px;
+
+  border:none;
+
+  border-radius:50%;
+
+  background:white;
+
+  cursor:pointer;
+
+  font-size:22px;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  transition:0.3s;
+
+}
+
+
+.theme-btn:hover {
+
+  transform:rotate(180deg) scale(1.1);
+
+}
+
+
+
+/* Input Area */
+
+.todo-input {
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:12px;
+
+  margin-bottom:25px;
+
+}
+
+
+
+.todo-input input {
+
+  width:100%;
+
+  padding:12px;
+
+  border:none;
+
+  outline:none;
+
+  border-radius:10px;
+
+  font-size:16px;
+
+}
+
+
+
+/* Add Button */
+
+.todo-input button {
+
+  width:100%;
+
+  padding:12px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#2563eb;
+
+  color:white;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+
+.todo-input button:hover {
+
+  background:#1d4ed8;
+
+}
+
+
+
+/* Todo List */
+
+.todo-list {
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:12px;
+
+}
+
+
+
+/* Todo Card */
+
+.todo-item {
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  background:rgba(255,255,255,0.12);
+
+  color:white;
+
+  padding:14px;
+
+  border-radius:12px;
+
+  transition:0.3s;
+
+}
+
+
+
+.todo-item:hover {
+
+  transform:translateY(-3px);
+
+  background:rgba(255,255,255,0.22);
+
+}
+
+
+
+/* Task Content */
+
+.task-content {
+
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+}
+
+
+
+.completed {
+
+  text-decoration:line-through;
+
+  color:#d1d5db;
+
+}
+
+
+
+/* Buttons */
+
+.action-buttons {
+
+  display:flex;
+
+  gap:8px;
+
+}
+
+
+
+.edit-btn,
+.save-btn,
+.delete-btn {
+
+  border:none;
+
+  color:white;
+
+  padding:8px 12px;
+
+  border-radius:8px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+
+}
+
+
+
+.edit-btn {
+
+  background:#2563eb;
+
+}
+
+
+.save-btn {
+
+  background:#16a34a;
+
+}
+
+
+.delete-btn {
+
+  background:#dc2626;
+
+}
+
+
+
+.edit-btn:hover,
+.save-btn:hover,
+.delete-btn:hover {
+
+  transform:scale(1.08);
+
+}
+
+
+
+/* Edit Input */
+
+.todo-item input[type="text"] {
+
+  flex:1;
+
+  padding:8px;
+
+  border:none;
+
+  outline:none;
+
+  border-radius:8px;
+
+}
+
+
+
+/* Empty Message */
+
+.empty-text {
+
+  color:white;
+
+  text-align:center;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+
+.todo-container{
+
+ padding:20px;
+
+}
+
+
+.header h1{
+
+ font-size:26px;
+
+}
+
+
+.todo-item{
+
+ flex-direction:column;
+
+ align-items:flex-start;
+
+ gap:12px;
+
+}
+
+
+.action-buttons{
+
+ width:100%;
+
+ justify-content:flex-end;
+
+}
+
+
+}
